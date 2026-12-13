@@ -4,7 +4,7 @@
 
 ## Demo
 
-[Watch the Project Demonstration](YOUR_VIDEO_LINK)
+[Watch the Project Demonstration]((https://github.com/dyl-404/CISC121_Project_DylanMorfe/blob/master/20261212_223401.mp4))
 
 ## Project Description
 
